@@ -1,1 +1,0 @@
-import{i as e,n as t,r as n,t as r}from"./index-CtkVMvOn.js";var i={},a={class:`home`};function o(r,i){return e(),n(`div`,a,[...i[0]||=[t(`h1`,null,`博客首页`,-1),t(`p`,null,`这里后续写博客列表`,-1)]])}var s=r(i,[[`render`,o]]);export{s as default};

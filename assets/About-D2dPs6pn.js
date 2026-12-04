@@ -1,1 +1,0 @@
-import{i as e,n as t,r as n,t as r}from"./index-CtkVMvOn.js";var i={};function a(r,i){return e(),n(`div`,null,[...i[0]||=[t(`h1`,null,`关于我`,-1)]])}var o=r(i,[[`render`,a]]);export{o as default};
