@@ -92,7 +92,16 @@ onBeforeUnmount(() => {
   window.removeEventListener('scroll', onScroll)
   sectionObserver?.disconnect()
   window.clearTimeout(copyTimer)
+  document.title = 'Sakurayae · 前端笔记'
 })
+
+watch(
+  article,
+  (value) => {
+    document.title = value ? `${value.title} · Sakurayae` : 'Sakurayae · 前端笔记'
+  },
+  { immediate: true },
+)
 
 watch(
   () => route.params.slug,
